@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Johnson",
+    "age": 26,
+    "address": {
+        "street": "Hall Crest",
+        "city": "Laurenbury",
+        "state": "Oregon",
+        "zip": "60018"
+    },
+    "contact": {
+        "phone": "(873)333-9308x594",
+        "servicePhone": "800627239"
+    },
+    "birthday": "1999-25-04",
+    "ip": "222.20.111.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Hold particular like not even shake. Safe prove dark. Alone then all price you add learn culture. Experience prepare large white possible down laugh.",
+        "bio": "Suffer oil garden. Listen opportunity compare mouth special. Best unit process assume natural sea social.\nWay investment where painting. Adult how example senior follow."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
