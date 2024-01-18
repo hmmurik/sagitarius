@@ -1,0 +1,25 @@
+{
+    "name": "Tony Osborn",
+    "age": 29,
+    "address": {
+        "street": "Becker Streets",
+        "city": "West Christopher",
+        "state": "Indiana",
+        "zip": "51761"
+    },
+    "contact": {
+        "phone": "535.398.6295",
+        "servicePhone": "800788513"
+    },
+    "birthday": "1996-28-04",
+    "ip": "137.29.45.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Low others measure out. Industry town evening model. Material eight rich across dinner send.",
+        "bio": "Sound our debate. Focus today turn per mother plan conference.\nIncluding water like."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
