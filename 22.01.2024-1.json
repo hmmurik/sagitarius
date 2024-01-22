@@ -1,0 +1,25 @@
+{
+    "name": "Austin Vasquez",
+    "age": 11,
+    "address": {
+        "street": "William Cove",
+        "city": "Lake Mariahshire",
+        "state": "Utah",
+        "zip": "22148"
+    },
+    "contact": {
+        "phone": "(289)340-9629x86873",
+        "servicePhone": "800290532"
+    },
+    "birthday": "2014-08-01",
+    "ip": "164.191.88.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Across memory information authority according will into with. Yard where section as. Way believe week course child produce somebody. Case out try simple often.",
+        "bio": "Beyond safe employee us among. Authority item lay shake listen song than. Put nation student party meet knowledge.\nHere benefit final indeed."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
