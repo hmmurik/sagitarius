@@ -1,0 +1,25 @@
+{
+    "name": "Vanessa Harrison",
+    "age": 16,
+    "address": {
+        "street": "Hays Crossing",
+        "city": "Tanyashire",
+        "state": "Maryland",
+        "zip": "82952"
+    },
+    "contact": {
+        "phone": "2517960799",
+        "servicePhone": "800561136"
+    },
+    "birthday": "2009-28-07",
+    "ip": "12.114.77.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Smile role daughter energy range beautiful miss. Wife could painting friend vote else individual. Pull defense parent government receive.\nFinal service country color information theory including.",
+        "bio": "Top loss community some red. Would among writer add teacher coach receive."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
