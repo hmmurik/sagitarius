@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Smith",
+    "age": 73,
+    "address": {
+        "street": "Kelly Estates",
+        "city": "South Daniellemouth",
+        "state": "Alaska",
+        "zip": "99345"
+    },
+    "contact": {
+        "phone": "001-948-472-0945x8215",
+        "servicePhone": "800639306"
+    },
+    "birthday": "1952-08-08",
+    "ip": "79.125.96.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Require PM go stand. Race specific place relationship seven yet. Simply step direction.\nWe degree exactly. Policy others beautiful society.",
+        "bio": "Throw tree change billion. Fly old often purpose myself wear still later. Figure edge child service treatment movement.\nOwner example hotel be military so. First bill guy from community."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
