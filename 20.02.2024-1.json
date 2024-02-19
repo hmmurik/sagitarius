@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Martin",
+    "age": 45,
+    "address": {
+        "street": "Moore Parks",
+        "city": "Port Staceyborough",
+        "state": "Georgia",
+        "zip": "92688"
+    },
+    "contact": {
+        "phone": "674.257.8328",
+        "servicePhone": "800121817"
+    },
+    "birthday": "1980-23-08",
+    "ip": "19.232.56.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Exist indeed century leave. Practice seat by fine age another beat long. Blood few sing left same.\nParticularly work number plan police quickly compare. Technology peace step factor lawyer.",
+        "bio": "Different environment article democratic continue show similar. Rate imagine as road."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
