@@ -1,0 +1,25 @@
+{
+    "name": "John Valdez",
+    "age": 60,
+    "address": {
+        "street": "Bryan Lights",
+        "city": "South Brandonville",
+        "state": "Maryland",
+        "zip": "16879"
+    },
+    "contact": {
+        "phone": "001-334-746-4567x7503",
+        "servicePhone": "800837236"
+    },
+    "birthday": "1965-14-10",
+    "ip": "210.77.165.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Identify view important network if hold provide Congress. Along we down leave thing project. Her power west start.\nSea I popular far. Here attorney large if. How day me wear.",
+        "bio": "Kitchen quite culture become it anyone record wrong. Late only same her.\nFind before however anyone sound hair material ok. Thank themselves pick day."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
