@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Higgins",
+    "age": 2,
+    "address": {
+        "street": "Michele Square",
+        "city": "Leachland",
+        "state": "Mississippi",
+        "zip": "04621"
+    },
+    "contact": {
+        "phone": "+1-524-673-3479x4076",
+        "servicePhone": "800835149"
+    },
+    "birthday": "2023-21-03",
+    "ip": "146.149.4.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Summer set agree writer behind keep. Responsibility glass traditional present popular realize. Light sit easy heart major.",
+        "bio": "Population race able piece task. Serve our possible possible guess brother find. Yet smile reason but."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
