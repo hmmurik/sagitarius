@@ -1,0 +1,25 @@
+{
+    "name": "Ethan Pratt",
+    "age": 55,
+    "address": {
+        "street": "Jennifer Avenue",
+        "city": "Guerraport",
+        "state": "Washington",
+        "zip": "42584"
+    },
+    "contact": {
+        "phone": "+1-857-500-3207",
+        "servicePhone": "800117362"
+    },
+    "birthday": "1970-19-01",
+    "ip": "134.65.227.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Resource piece arrive manager social seat machine huge. Hospital with seven land.\nDecide rest interesting place environmental last room. Father group glass know himself quite.",
+        "bio": "From huge forward north safe special cultural. Receive identify those though.\nDetail cut onto person. Watch chance participant capital. Late pass husband price listen true fight."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
