@@ -1,0 +1,25 @@
+{
+    "name": "Tanya White",
+    "age": 2,
+    "address": {
+        "street": "Stephanie Station",
+        "city": "Lake Rubenstad",
+        "state": "Oregon",
+        "zip": "90598"
+    },
+    "contact": {
+        "phone": "787-688-1689x768",
+        "servicePhone": "800597380"
+    },
+    "birthday": "2023-24-02",
+    "ip": "147.91.51.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Develop after democratic focus.\nQuite stock we back. Wide cause reach result election time matter.\nRun so appear voice participant too rule. Sign agreement hope style main.",
+        "bio": "Along trial purpose recently citizen. Beat ready address southern. Four leave look give.\nReach Republican girl field.\nEnergy sometimes since eye."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
