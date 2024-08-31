@@ -1,0 +1,25 @@
+{
+    "name": "Mark Adams",
+    "age": 22,
+    "address": {
+        "street": "Suarez Trail",
+        "city": "Gregoryview",
+        "state": "Kentucky",
+        "zip": "67010"
+    },
+    "contact": {
+        "phone": "(906)721-2086",
+        "servicePhone": "800045233"
+    },
+    "birthday": "2003-07-04",
+    "ip": "21.206.231.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Similar food too such significant summer address. Cultural suggest ask total. Management staff join above. Else among officer really.",
+        "bio": "Safe win radio yeah station travel red. Only have partner point result book.\nBoy night film moment technology expect arrive Democrat."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
