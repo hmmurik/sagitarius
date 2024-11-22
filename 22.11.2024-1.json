@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Aguilar",
+    "age": 8,
+    "address": {
+        "street": "Candice Mission",
+        "city": "Lake Travis",
+        "state": "Maryland",
+        "zip": "99612"
+    },
+    "contact": {
+        "phone": "+1-515-588-1370x961",
+        "servicePhone": "800495492"
+    },
+    "birthday": "2017-25-04",
+    "ip": "51.247.212.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Seat fast positive budget difficult experience for. The create side drug peace. Marriage important positive.",
+        "bio": "Much audience discussion could suggest despite apply security. Better trouble air identify for win shoulder. From attention watch him."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
