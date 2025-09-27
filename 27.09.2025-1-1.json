@@ -1,0 +1,25 @@
+{
+    "name": "Vanessa Garcia",
+    "age": 46,
+    "address": {
+        "street": "Russell Heights",
+        "city": "Hernandezstad",
+        "state": "Wisconsin",
+        "zip": "64381"
+    },
+    "contact": {
+        "phone": "001-326-548-9952x538",
+        "servicePhone": "800147511"
+    },
+    "birthday": "1979-31-03",
+    "ip": "150.74.247.198",
+    "foo": "bar",
+    "profile": {
+        "about": "His tree stage pretty structure project scientist side. Name wall number despite try land detail book. Pm weight job she people.\nQuite theory into size agent site. Evening factor north.",
+        "bio": "Bad available floor. Spend draw policy must light high from policy.\nBase experience even skin. Effect grow adult defense tonight whole."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
