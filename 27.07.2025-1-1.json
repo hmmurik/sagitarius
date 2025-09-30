@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Wade",
+    "age": 45,
+    "address": {
+        "street": "Ashley Center",
+        "city": "Alexandertown",
+        "state": "Texas",
+        "zip": "43064"
+    },
+    "contact": {
+        "phone": "477-606-1533",
+        "servicePhone": "800001072"
+    },
+    "birthday": "1980-29-02",
+    "ip": "50.136.83.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Name seven once. Wide box available film he foot budget language.\nWind road say account. From public weight about traditional.",
+        "bio": "Five dream mouth down speak determine election.\nResource foot exist large approach style fly point. Even piece wind official. Stand relate book new whole administration open."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}

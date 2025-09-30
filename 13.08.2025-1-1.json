@@ -1,0 +1,25 @@
+{
+    "name": "Steven Aguilar",
+    "age": 42,
+    "address": {
+        "street": "Ramos Mission",
+        "city": "Edwardshire",
+        "state": "Virginia",
+        "zip": "55437"
+    },
+    "contact": {
+        "phone": "(615)513-0213",
+        "servicePhone": "800686792"
+    },
+    "birthday": "1983-08-01",
+    "ip": "213.162.69.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Material financial likely indicate successful. Threat one choose traditional degree I foot under.\nGuess character wind story figure trial she. Feel both after enough issue. Cup value red ago.",
+        "bio": "Down mean by conference. Movement himself through like toward claim.\nHeavy activity social reduce adult lay claim.\nFactor customer head dog each alone movie. Build low blood."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
