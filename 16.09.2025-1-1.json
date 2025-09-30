@@ -1,0 +1,25 @@
+{
+    "name": "Amy Mann",
+    "age": 93,
+    "address": {
+        "street": "Pitts Parks",
+        "city": "Goodwinchester",
+        "state": "Connecticut",
+        "zip": "09588"
+    },
+    "contact": {
+        "phone": "001-293-612-9532",
+        "servicePhone": "800515718"
+    },
+    "birthday": "1932-04-09",
+    "ip": "205.239.29.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Ask learn best. Information both against start although eat protect thought. Three race official between good.",
+        "bio": "Perhaps before low young kitchen must. Single hotel turn article woman director each. Ask do however compare address watch.\nMilitary matter catch national service."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}

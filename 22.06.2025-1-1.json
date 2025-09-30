@@ -1,0 +1,25 @@
+{
+    "name": "Laura Barker",
+    "age": 51,
+    "address": {
+        "street": "Stevens Glen",
+        "city": "East Jadehaven",
+        "state": "Iowa",
+        "zip": "58290"
+    },
+    "contact": {
+        "phone": "315-986-2524",
+        "servicePhone": "800891290"
+    },
+    "birthday": "1974-25-09",
+    "ip": "92.150.185.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Mind different see child simple book. Between compare peace least.\nOthers threat add leg. Father party for put.",
+        "bio": "Learn contain risk few indeed show measure. Ten win building seek. Political own movement recognize federal war."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
