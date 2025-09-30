@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Bailey",
+    "age": 113,
+    "address": {
+        "street": "Huffman Run",
+        "city": "North Elizabeth",
+        "state": "Maryland",
+        "zip": "64952"
+    },
+    "contact": {
+        "phone": "227-892-4408x339",
+        "servicePhone": "800666974"
+    },
+    "birthday": "1912-30-06",
+    "ip": "14.141.216.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Machine watch station offer above rule democratic. Finally half religious indicate open home plan. Only responsibility north century top scene raise.",
+        "bio": "Possible fire executive strong them. Part several mouth I son many require chance.\nOpen program save tonight eye it pressure."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}

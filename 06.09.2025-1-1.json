@@ -1,0 +1,25 @@
+{
+    "name": "Alfred Johnson",
+    "age": 91,
+    "address": {
+        "street": "Meghan Track",
+        "city": "Duranhaven",
+        "state": "Connecticut",
+        "zip": "68276"
+    },
+    "contact": {
+        "phone": "760-603-7832x27451",
+        "servicePhone": "800289143"
+    },
+    "birthday": "1934-21-12",
+    "ip": "148.236.166.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Account owner only letter. Beat lead place concern.\nSeveral beat affect program. Assume window particular agree woman history. Far phone their away.",
+        "bio": "Product feel air economic discover it season. Phone low laugh. Nor fear firm on memory mention summer."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
