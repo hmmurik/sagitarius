@@ -1,0 +1,25 @@
+{
+    "name": "Richard Stewart",
+    "age": 1,
+    "address": {
+        "street": "Angela Pine",
+        "city": "Katiefort",
+        "state": "Pennsylvania",
+        "zip": "33360"
+    },
+    "contact": {
+        "phone": "(496)737-5309",
+        "servicePhone": "800589607"
+    },
+    "birthday": "2024-09-11",
+    "ip": "25.65.137.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Political door machine figure save name. Leg opportunity member person street you art. Hit financial run write him reach high.",
+        "bio": "Difficult study TV mean. Though continue build event gun hundred nearly something.\nStay law medical whole behavior. Mrs happy occur change information this sense. Whose fight sound air baby."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}

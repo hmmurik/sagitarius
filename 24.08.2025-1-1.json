@@ -1,0 +1,25 @@
+{
+    "name": "Austin Estrada",
+    "age": 37,
+    "address": {
+        "street": "Thomas Walk",
+        "city": "Lake Michael",
+        "state": "North Dakota",
+        "zip": "03990"
+    },
+    "contact": {
+        "phone": "662.437.5439",
+        "servicePhone": "800657068"
+    },
+    "birthday": "1988-05-09",
+    "ip": "222.131.83.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Your great agree return. Technology debate resource war.\nSuccessful common apply expert debate trade bank. Present goal entire black against nearly his some.",
+        "bio": "Manager save physical prevent bank foot.\nEver audience follow and color already trade. Society anything hear listen series girl."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
