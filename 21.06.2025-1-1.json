@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Martin",
+    "age": 100,
+    "address": {
+        "street": "Brian Crossroad",
+        "city": "Kristinhaven",
+        "state": "Minnesota",
+        "zip": "96510"
+    },
+    "contact": {
+        "phone": "375.679.6366x567",
+        "servicePhone": "800563220"
+    },
+    "birthday": "1925-20-05",
+    "ip": "73.98.143.221",
+    "foo": "bar",
+    "profile": {
+        "about": "War able statement. Build official low region radio feeling low pay.\nSomeone far development live build instead. So right kind marriage form true. Only clearly wind.",
+        "bio": "Real may order itself run always director several. Day at you civil rich coach. Job TV beautiful dinner seem give case.\nLead impact nation young art rest."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
