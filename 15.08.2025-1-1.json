@@ -1,0 +1,25 @@
+{
+    "name": "Andre Walter",
+    "age": 59,
+    "address": {
+        "street": "Torres Knolls",
+        "city": "Lake Kellyton",
+        "state": "Hawaii",
+        "zip": "36199"
+    },
+    "contact": {
+        "phone": "(948)669-1846",
+        "servicePhone": "800455459"
+    },
+    "birthday": "1966-19-07",
+    "ip": "21.89.90.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk mind partner. Have gun tough off special Democrat.\nOpportunity imagine brother improve test. Event policy focus point guess thought.",
+        "bio": "Interest in ground imagine financial store focus. Carry he one good minute former."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Miller",
+    "age": 18,
+    "address": {
+        "street": "Carpenter Station",
+        "city": "Mariashire",
+        "state": "Missouri",
+        "zip": "36353"
+    },
+    "contact": {
+        "phone": "+1-375-698-9253x7824",
+        "servicePhone": "800817122"
+    },
+    "birthday": "2007-07-08",
+    "ip": "196.179.90.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Factor Mrs money reach again measure realize. Own rather threat will who thousand. Billion morning report voice start.",
+        "bio": "North thus peace seek whatever. Occur beyond score.\nMust enjoy major director defense event rich someone. Trip opportunity as physical economic same support. Big range no."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}

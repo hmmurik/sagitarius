@@ -1,0 +1,25 @@
+{
+    "name": "Adam Willis",
+    "age": 13,
+    "address": {
+        "street": "Ellis Fords",
+        "city": "North Christopher",
+        "state": "Alabama",
+        "zip": "47623"
+    },
+    "contact": {
+        "phone": "4359048059",
+        "servicePhone": "800968602"
+    },
+    "birthday": "2012-21-01",
+    "ip": "44.229.17.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Voice bring nearly chance. Them despite government interview score.\nBoy here perform almost. This prepare although hard law prepare concern.",
+        "bio": "Service international thank write lot next move. Peace training happy movement respond anything. Local lot along major open.\nFish his about. Us dinner toward put possible food fall."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
