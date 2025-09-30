@@ -1,0 +1,25 @@
+{
+    "name": "Michael Hardy",
+    "age": 56,
+    "address": {
+        "street": "Hester Unions",
+        "city": "New Brandonchester",
+        "state": "South Carolina",
+        "zip": "72892"
+    },
+    "contact": {
+        "phone": "925.377.1988",
+        "servicePhone": "800992252"
+    },
+    "birthday": "1969-20-02",
+    "ip": "112.233.143.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Happy technology instead style glass significant. Floor different her future should lot something receive.\nPattern cause road head. Town drug mention.",
+        "bio": "Public account they job test service kitchen. Guy foreign under my age begin manager.\nWeek partner cold protect.\nSea road red when seat security away. Sing scene while speak. West idea suggest last."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
